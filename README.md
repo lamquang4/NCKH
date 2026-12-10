@@ -10,11 +10,11 @@
 
 **Quy trình mua hàng**
 
-[Xem video demo](https://quanglam.vercel.app/assets/projects/project2/video2.mp4)
+![](docs/videos/video2.gif)
 
 **Tương tác với trợ lý ảo**
 
-[Xem video demo](https://quanglam.vercel.app/assets/projects/project2/video1.mp4)
+![](docs/videos/video1.gif)
 
 ## Cài đặt môi trường
 
